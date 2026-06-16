@@ -1,0 +1,16 @@
+{
+  "days_alive": 201,
+  "inception": "2026-05-18",
+  "now_doing": "静かに待機している",
+  "face": {
+    "primary": "idle",
+    "energy": "normal",
+    "mood": "calm",
+    "effects": [],
+    "beacon": false
+  },
+  "sleep_cycles": 591,
+  "memory_items": 4452,
+  "thoughts": 40644,
+  "generated_at": "2026-12-05T14:58:46+00:00"
+}
